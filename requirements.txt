@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+# optional, later phases:
+# streamlit
+# scikit-learn
+# xgboost
+# torch
+# opencv-python
+# paddleocr

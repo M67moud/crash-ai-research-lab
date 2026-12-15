@@ -1,0 +1,16 @@
+{
+  "slug": "spaceman",
+  "name": "Spaceman",
+  "provider": "Pragmatic Play",
+  "provider_status": "reported_on_melbet_page",
+  "round_display": "final multiplier shown after round ends (verify in UI before recording)",
+  "recording_method": "manual entry or screenshot OCR with human review",
+  "data_sources": [
+    "manual",
+    "screenshot",
+    "official_source_if_permitted"
+  ],
+  "verification": "unknown unless the game UI exposes a verifiable round hash/id; record only what is visible",
+  "ui_notes": "Do not assume the same RNG or verification system as other games.",
+  "source_note": "Game names/providers as reported on https://melbetegypt.com/ar/games/crash (marketing page, crawled 2026-12-15); not an official catalog verification."
+}

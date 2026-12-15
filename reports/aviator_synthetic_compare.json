@@ -1,0 +1,77 @@
+{
+  "n_train": 1592,
+  "n_test": 398,
+  "regression_log_multiplier": {
+    "train_median_baseline": {
+      "mae_multiplier": 7.898919597989948,
+      "rmse_multiplier": 86.68825203540999,
+      "mae_log": 0.6635041305843239
+    },
+    "last_value_baseline": {
+      "mae_multiplier": 14.856130653266327,
+      "rmse_multiplier": 122.27116596167768,
+      "mae_log": 0.9567434831932377
+    },
+    "ridge_lags": {
+      "mae_multiplier": 7.978656963571508,
+      "rmse_multiplier": 86.63156851765592,
+      "mae_log": 0.697633735824705
+    }
+  },
+  "classification_ge_2x": {
+    "base_rate": 0.4937185929648241,
+    "constant_baseline": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "brier": 0.24972380747960912,
+      "calibration": [
+        {
+          "bin": 4,
+          "n": 398,
+          "mean_pred": 0.4937185929648241,
+          "actual_rate": 0.4748743718592965
+        }
+      ]
+    },
+    "logistic_lags": {
+      "precision": 0.47368421052631576,
+      "recall": 0.7142857142857143,
+      "f1": 0.5696202531645569,
+      "brier": 0.2508786503564423,
+      "calibration": [
+        {
+          "bin": 0,
+          "n": 80,
+          "mean_pred": 0.44143309563630095,
+          "actual_rate": 0.425
+        },
+        {
+          "bin": 1,
+          "n": 79,
+          "mean_pred": 0.49971600407194655,
+          "actual_rate": 0.5316455696202531
+        },
+        {
+          "bin": 2,
+          "n": 80,
+          "mean_pred": 0.5200764468829249,
+          "actual_rate": 0.4125
+        },
+        {
+          "bin": 3,
+          "n": 79,
+          "mean_pred": 0.5405844400527259,
+          "actual_rate": 0.5316455696202531
+        },
+        {
+          "bin": 4,
+          "n": 80,
+          "mean_pred": 0.5659942687507991,
+          "actual_rate": 0.475
+        }
+      ]
+    }
+  },
+  "note": "Compare against baselines on the untouched temporal test split; training accuracy proves nothing."
+}
